@@ -1,10 +1,10 @@
-//muy mal
+//Gracias, eres el mejor
 
 public void main(){
     system.out.println("Hola mundo");
 }
 
-//No funciona esta
+//funciona 
 public void salido(){
     return "Hi, how are you?";
 }
